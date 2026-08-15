@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database (contains local test chat logs, not needed in the repo)
+database/chatbot.db
+
+# NLTK downloaded data (regenerated automatically on first run)
+nltk_data/
+
+# OS / editor files
+.DS_Store
+.vscode/
+*.swp
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Streamlit local config/secrets (if you add any later)
+.streamlit/secrets.toml

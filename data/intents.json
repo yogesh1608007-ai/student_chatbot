@@ -1,0 +1,360 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey there",
+        "Good morning",
+        "Good afternoon",
+        "Hey",
+        "Is anyone there?",
+        "Hello bot",
+        "Hi bot",
+        "Namaste",
+        "Hey, how are you?",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello! I'm your Student Support Assistant. How can I help you today?",
+        "Hi there! Ask me about admissions, fees, exams, hostel, library and more.",
+        "Hey! I'm here to help with your college-related questions."
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Thanks, bye",
+        "That's all for now",
+        "Talk to you later",
+        "Thank you, goodbye",
+        "I'm leaving now",
+        "Ok bye",
+        "See ya"
+      ],
+      "responses": [
+        "Goodbye! Feel free to come back if you have more questions.",
+        "Take care! Good luck with your studies.",
+        "Bye! Reach out anytime you need help."
+      ]
+    },
+    {
+      "tag": "admission_query",
+      "patterns": [
+        "How can I apply for admission?",
+        "What is the admission process?",
+        "When do admissions open?",
+        "What documents are needed for admission?",
+        "Is there an entrance exam for admission?",
+        "What is the eligibility criteria for admission?",
+        "How do I get admitted to this college?",
+        "What is the last date to apply?",
+        "Can I apply for admission online?",
+        "What is the admission fee?",
+        "Do you offer lateral entry admission?",
+        "What are the seats available this year?",
+        "Is there an admission form available?",
+        "How many seats are there in computer science?",
+        "What is the cutoff for admission?"
+      ],
+      "responses": [
+        "Admissions open in June every year. You need your 12th marksheet, ID proof, and category certificate (if applicable). Apply through the college admission portal.",
+        "The admission process includes online application, document verification, and merit-list based selection. Check the admissions page for exact dates.",
+        "Eligibility depends on your course; generally 50%+ in 12th with relevant subjects is required. Visit the admissions office for course-specific criteria."
+      ]
+    },
+    {
+      "tag": "fee_query",
+      "patterns": [
+        "What is the semester fee?",
+        "How can I pay my fees?",
+        "When is the fee deadline?",
+        "What are the college fees?",
+        "Is online fee payment available?",
+        "How much is the annual fee?",
+        "What is the fee structure?",
+        "Can I pay fees in installments?",
+        "Is there a late fee penalty?",
+        "What is the hostel fee?",
+        "Where can I get my fee receipt?",
+        "What happens if I miss the fee deadline?",
+        "Are there any scholarships that reduce fees?",
+        "How do I check my pending dues?"
+      ],
+      "responses": [
+        "The semester fee is around ₹45,000, payable online through the student portal or via demand draft at the accounts office.",
+        "Fees can be paid online (net banking/UPI/card) or offline at the accounts office. Deadlines are usually the first week of each semester.",
+        "Late payment attracts a fine of ₹100 per day after the deadline. You can check installment options with the accounts department."
+      ]
+    },
+    {
+      "tag": "courses_query",
+      "patterns": [
+        "What courses do you offer?",
+        "Is there a Computer Science course?",
+        "What subjects are in the second year?",
+        "Can I switch my branch?",
+        "What electives are available?",
+        "Do you offer a minor in AI?",
+        "What is the course curriculum?",
+        "How many credits do I need to graduate?",
+        "Is there a data science specialization?",
+        "What is the difference between core and elective subjects?",
+        "Can I take a certification course alongside my degree?",
+        "What programming languages are taught in first year?",
+        "Is there an option for a double major?",
+        "How do I choose my elective subjects?",
+        "What is the total duration of the B.Tech course?"
+      ],
+      "responses": [
+        "We offer B.Tech programs in Computer Science, Electronics, Mechanical, and Civil Engineering, along with BCA and BBA courses.",
+        "The curriculum includes core subjects plus electives like AI, Data Science, Web Development, and Cybersecurity from the 3rd semester onward.",
+        "Branch change requests are considered after 1st year based on CGPA and seat availability. Contact the academic office for details."
+      ]
+    },
+    {
+      "tag": "timetable_query",
+      "patterns": [
+        "What is today's timetable?",
+        "When is my next class?",
+        "Can I see the class schedule?",
+        "What time does college start?",
+        "Is there a class on Saturday?",
+        "What is the lab schedule?",
+        "When does the lecture end?",
+        "Where can I find my timetable?",
+        "Has the timetable changed this week?",
+        "What subject is scheduled after lunch?",
+        "How many periods are there in a day?",
+        "What is the weekly class routine?",
+        "Which room is my next lecture in?",
+        "Is there a free period today?",
+        "What time is the physics lecture?"
+      ],
+      "responses": [
+        "College hours are 9:00 AM to 4:00 PM, Monday to Friday. Your timetable is available on the student portal under 'My Schedule'.",
+        "Lab sessions are usually scheduled in the afternoon slots. Check the notice board or portal for the latest updates.",
+        "Timetables may change due to faculty availability; always check the portal for the most recent version."
+      ]
+    },
+    {
+      "tag": "exam_query",
+      "patterns": [
+        "When will exams start?",
+        "Can you tell me the examination dates?",
+        "When is my semester exam?",
+        "What is the exam schedule?",
+        "How many papers are there in the exam?",
+        "Is there an internal assessment before finals?",
+        "What is the syllabus for the exam?",
+        "Where can I download the admit card?",
+        "What is the minimum attendance to sit for exams?",
+        "Are backlog exams conducted separately?",
+        "What is the exam pattern?",
+        "How long is each exam paper?"
+      ],
+      "responses": [
+        "Semester exams typically begin in the last week of November and April. The detailed datesheet is released 3 weeks in advance on the portal.",
+        "You need at least 75% attendance to be eligible to sit for the semester exams. Admit cards are downloadable from the student portal.",
+        "Exams generally consist of a 3-hour theory paper plus internal assessments (20% weight) done throughout the semester."
+      ]
+    },
+    {
+      "tag": "result_query",
+      "patterns": [
+        "When will results be declared?",
+        "How can I check my result?",
+        "Where can I see my marksheet?",
+        "Has the result been announced?",
+        "What is the passing percentage?",
+        "How do I apply for revaluation?",
+        "Can I get a photocopy of my answer sheet?",
+        "What is my CGPA calculation formula?",
+        "When is the result usually published after exams?",
+        "How do I download my grade card?",
+        "My result is not showing on the portal",
+        "What grade did I get in mathematics?",
+        "Can I get my result through email?",
+        "Is supplementary exam result out?",
+        "How many students passed this semester?",
+        "What is a backlog and how does it affect my result?"
+      ],
+      "responses": [
+        "Results are usually declared within 4-6 weeks after the exam ends and can be checked on the student portal under 'Results'.",
+        "The minimum passing percentage is 40% per subject. Revaluation requests can be submitted within 7 days of result declaration.",
+        "CGPA is calculated as the credit-weighted average of grade points across all semesters. Your grade card is downloadable from the portal."
+      ]
+    },
+    {
+      "tag": "scholarship_query",
+      "patterns": [
+        "What scholarships are available?",
+        "How do I apply for a scholarship?",
+        "Am I eligible for a merit scholarship?",
+        "Is there a scholarship for economically weaker students?",
+        "What documents are needed for scholarship application?",
+        "When is the scholarship application deadline?",
+        "Do you offer sports scholarships?",
+        "How much scholarship amount can I get?",
+        "Is there a government scholarship scheme available?"
+      ],
+      "responses": [
+        "We offer merit-based, need-based, sports, and government scholarships. Applications open at the start of each academic year.",
+        "Merit scholarships require a CGPA above 8.5, while need-based scholarships require income certificates. Apply via the scholarship portal.",
+        "Scholarship amounts range from 10% to 100% fee waiver depending on the category and performance."
+      ]
+    },
+    {
+      "tag": "attendance_query",
+      "patterns": [
+        "What is the minimum attendance required?",
+        "How can I check my attendance percentage?",
+        "What happens if my attendance is low?",
+        "Can I get attendance exemption for medical reasons?",
+        "Is attendance calculated per subject or overall?",
+        "Where can I view my attendance record?",
+        "How many classes can I miss?",
+        "Is there a condonation process for low attendance?",
+        "Does attendance affect my internal marks?",
+        "Can I get attendance for attending a workshop?",
+        "How is attendance marked in the lab?",
+        "What if I forget to sign the attendance sheet?"
+      ],
+      "responses": [
+        "Minimum attendance required is 75% per subject to be eligible for exams. You can check your attendance on the student portal.",
+        "Medical leave with a valid certificate can be considered for attendance condonation, subject to approval from the academic office.",
+        "Attendance is tracked per subject; falling below 75% in any subject may require a condonation application."
+      ]
+    },
+    {
+      "tag": "library_query",
+      "patterns": [
+        "What are the library timings?",
+        "How many books can I borrow?",
+        "How do I renew a library book?",
+        "Is there a fine for late return of books?",
+        "Can I access e-books from the library?",
+        "How do I search for a book in the library catalog?",
+        "Is the library open on weekends?",
+        "Can I reserve a book online?"
+      ],
+      "responses": [
+        "The library is open from 8:00 AM to 8:00 PM on weekdays and 9:00 AM to 2:00 PM on Saturdays. Students can borrow up to 4 books at a time.",
+        "Late return fine is ₹2 per day per book. Books can be renewed once online through the library management system if not reserved by others.",
+        "E-books and journals are accessible via the library's digital portal using your student login."
+      ]
+    },
+    {
+      "tag": "hostel_query",
+      "patterns": [
+        "How can I apply for hostel accommodation?",
+        "What is the hostel fee?",
+        "Is mess food included in hostel fees?",
+        "What are the hostel rules?",
+        "Can I change my hostel room?",
+        "Is wifi available in the hostel?",
+        "What is the hostel curfew time?",
+        "Are there separate hostels for boys and girls?",
+        "How do I report a hostel maintenance issue?",
+        "How do I get a hostel leave pass?",
+        "What is the hostel room capacity?",
+        "Is laundry service available in hostel?",
+        "Can day scholars apply for hostel later?",
+        "What is the mess menu for this week?"
+      ],
+      "responses": [
+        "Hostel applications open along with admissions. Fees are around ₹60,000/year including mess charges, payable at the accounts office.",
+        "Hostel curfew is 10:00 PM on weekdays and 11:00 PM on weekends. Separate hostels are available for boys and girls with Wi-Fi facility.",
+        "Room change requests can be submitted to the hostel warden, subject to availability. Maintenance issues should be reported to the hostel office."
+      ]
+    },
+    {
+      "tag": "placement_query",
+      "patterns": [
+        "Which companies visit for placements?",
+        "What is the average placement package?",
+        "How can I register for campus placements?",
+        "Is there placement training provided?",
+        "What is the highest package offered?",
+        "When do placements usually start?",
+        "Do you provide internship opportunities?",
+        "What is the placement percentage last year?",
+        "Is there a resume building workshop?"
+      ],
+      "responses": [
+        "Companies like TCS, Infosys, Wipro, and several startups visit for campus placements. The average package is around ₹5-6 LPA.",
+        "Placement training including aptitude tests, mock interviews, and resume workshops starts from the 6th semester.",
+        "Placements typically begin in the 7th semester. The placement cell also arranges internships during summer breaks."
+      ]
+    },
+    {
+      "tag": "facilities_query",
+      "patterns": [
+        "What facilities does the college have?",
+        "Is there a gym on campus?",
+        "Do you have a sports ground?",
+        "Is there a canteen in college?",
+        "Is wifi available on campus?",
+        "Do you have a medical facility on campus?",
+        "Is there a computer lab available?",
+        "What extracurricular activities are offered?",
+        "Is there a badminton court on campus?",
+        "Does the college have an auditorium?",
+        "Is there a cafeteria near the hostel?",
+        "Are there charging points in classrooms?",
+        "Does the campus have CCTV security?"
+      ],
+      "responses": [
+        "The campus has a canteen, sports ground, gym, computer labs, medical room, and free Wi-Fi for all students.",
+        "We offer extracurricular activities like sports clubs, cultural fests, coding clubs, and technical societies.",
+        "Computer labs are available with 24/7 access during exam season; check with the lab in-charge for regular hours."
+      ]
+    },
+    {
+      "tag": "academic_calendar_query",
+      "patterns": [
+        "When does the semester start?",
+        "What is the academic calendar for this year?",
+        "When are the semester breaks?",
+        "When does college reopen after vacation?",
+        "What are the important academic dates?",
+        "When is the mid-semester break?",
+        "When do internal assessments usually happen?",
+        "What is the last working day of this semester?",
+        "When is the annual college fest?",
+        "What is the orientation day schedule for new students?"
+      ],
+      "responses": [
+        "The odd semester usually starts in July and the even semester in January. Full academic calendar is published on the college website.",
+        "Semester breaks are typically in December (2 weeks) and June (6-8 weeks). Exact dates are on the academic calendar PDF.",
+        "Mid-semester breaks of about a week occur around September and February; check the calendar for confirmed dates."
+      ]
+    },
+    {
+      "tag": "general_faq",
+      "patterns": [
+        "Who is the principal of the college?",
+        "What is the college address?",
+        "How can I contact student support?",
+        "Is there a student helpdesk?",
+        "What is the college website?",
+        "How can I meet my class advisor?",
+        "Where is the administration office located?",
+        "What is the emergency contact number?",
+        "How do I get a bonafide certificate?",
+        "How can I raise a complaint about a faculty member?",
+        "Where do I submit a leave application?",
+        "How can I get a transfer certificate?"
+      ],
+      "responses": [
+        "You can reach student support at support@college.edu or visit the student helpdesk near the main administration block.",
+        "The administration office is located in Block A, ground floor, open 9 AM to 5 PM on weekdays.",
+        "For urgent issues, contact the emergency helpline displayed on the college notice board and website."
+      ]
+    }
+  ]
+}

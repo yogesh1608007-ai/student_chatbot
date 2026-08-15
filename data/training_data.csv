@@ -1,0 +1,197 @@
+text,intent
+Hi,greeting
+Hello,greeting
+Hey there,greeting
+Good morning,greeting
+Good afternoon,greeting
+Hey,greeting
+Is anyone there?,greeting
+Hello bot,greeting
+Hi bot,greeting
+Namaste,greeting
+"Hey, how are you?",greeting
+Good evening,greeting
+Bye,farewell
+Goodbye,farewell
+See you later,farewell
+"Thanks, bye",farewell
+That's all for now,farewell
+Talk to you later,farewell
+"Thank you, goodbye",farewell
+I'm leaving now,farewell
+Ok bye,farewell
+See ya,farewell
+How can I apply for admission?,admission_query
+What is the admission process?,admission_query
+When do admissions open?,admission_query
+What documents are needed for admission?,admission_query
+Is there an entrance exam for admission?,admission_query
+What is the eligibility criteria for admission?,admission_query
+How do I get admitted to this college?,admission_query
+What is the last date to apply?,admission_query
+Can I apply for admission online?,admission_query
+What is the admission fee?,admission_query
+Do you offer lateral entry admission?,admission_query
+What are the seats available this year?,admission_query
+Is there an admission form available?,admission_query
+How many seats are there in computer science?,admission_query
+What is the cutoff for admission?,admission_query
+What is the semester fee?,fee_query
+How can I pay my fees?,fee_query
+When is the fee deadline?,fee_query
+What are the college fees?,fee_query
+Is online fee payment available?,fee_query
+How much is the annual fee?,fee_query
+What is the fee structure?,fee_query
+Can I pay fees in installments?,fee_query
+Is there a late fee penalty?,fee_query
+What is the hostel fee?,fee_query
+Where can I get my fee receipt?,fee_query
+What happens if I miss the fee deadline?,fee_query
+Are there any scholarships that reduce fees?,fee_query
+How do I check my pending dues?,fee_query
+What courses do you offer?,courses_query
+Is there a Computer Science course?,courses_query
+What subjects are in the second year?,courses_query
+Can I switch my branch?,courses_query
+What electives are available?,courses_query
+Do you offer a minor in AI?,courses_query
+What is the course curriculum?,courses_query
+How many credits do I need to graduate?,courses_query
+Is there a data science specialization?,courses_query
+What is the difference between core and elective subjects?,courses_query
+Can I take a certification course alongside my degree?,courses_query
+What programming languages are taught in first year?,courses_query
+Is there an option for a double major?,courses_query
+How do I choose my elective subjects?,courses_query
+What is the total duration of the B.Tech course?,courses_query
+What is today's timetable?,timetable_query
+When is my next class?,timetable_query
+Can I see the class schedule?,timetable_query
+What time does college start?,timetable_query
+Is there a class on Saturday?,timetable_query
+What is the lab schedule?,timetable_query
+When does the lecture end?,timetable_query
+Where can I find my timetable?,timetable_query
+Has the timetable changed this week?,timetable_query
+What subject is scheduled after lunch?,timetable_query
+How many periods are there in a day?,timetable_query
+What is the weekly class routine?,timetable_query
+Which room is my next lecture in?,timetable_query
+Is there a free period today?,timetable_query
+What time is the physics lecture?,timetable_query
+When will exams start?,exam_query
+Can you tell me the examination dates?,exam_query
+When is my semester exam?,exam_query
+What is the exam schedule?,exam_query
+How many papers are there in the exam?,exam_query
+Is there an internal assessment before finals?,exam_query
+What is the syllabus for the exam?,exam_query
+Where can I download the admit card?,exam_query
+What is the minimum attendance to sit for exams?,exam_query
+Are backlog exams conducted separately?,exam_query
+What is the exam pattern?,exam_query
+How long is each exam paper?,exam_query
+When will results be declared?,result_query
+How can I check my result?,result_query
+Where can I see my marksheet?,result_query
+Has the result been announced?,result_query
+What is the passing percentage?,result_query
+How do I apply for revaluation?,result_query
+Can I get a photocopy of my answer sheet?,result_query
+What is my CGPA calculation formula?,result_query
+When is the result usually published after exams?,result_query
+How do I download my grade card?,result_query
+My result is not showing on the portal,result_query
+What grade did I get in mathematics?,result_query
+Can I get my result through email?,result_query
+Is supplementary exam result out?,result_query
+How many students passed this semester?,result_query
+What is a backlog and how does it affect my result?,result_query
+What scholarships are available?,scholarship_query
+How do I apply for a scholarship?,scholarship_query
+Am I eligible for a merit scholarship?,scholarship_query
+Is there a scholarship for economically weaker students?,scholarship_query
+What documents are needed for scholarship application?,scholarship_query
+When is the scholarship application deadline?,scholarship_query
+Do you offer sports scholarships?,scholarship_query
+How much scholarship amount can I get?,scholarship_query
+Is there a government scholarship scheme available?,scholarship_query
+What is the minimum attendance required?,attendance_query
+How can I check my attendance percentage?,attendance_query
+What happens if my attendance is low?,attendance_query
+Can I get attendance exemption for medical reasons?,attendance_query
+Is attendance calculated per subject or overall?,attendance_query
+Where can I view my attendance record?,attendance_query
+How many classes can I miss?,attendance_query
+Is there a condonation process for low attendance?,attendance_query
+Does attendance affect my internal marks?,attendance_query
+Can I get attendance for attending a workshop?,attendance_query
+How is attendance marked in the lab?,attendance_query
+What if I forget to sign the attendance sheet?,attendance_query
+What are the library timings?,library_query
+How many books can I borrow?,library_query
+How do I renew a library book?,library_query
+Is there a fine for late return of books?,library_query
+Can I access e-books from the library?,library_query
+How do I search for a book in the library catalog?,library_query
+Is the library open on weekends?,library_query
+Can I reserve a book online?,library_query
+How can I apply for hostel accommodation?,hostel_query
+What is the hostel fee?,hostel_query
+Is mess food included in hostel fees?,hostel_query
+What are the hostel rules?,hostel_query
+Can I change my hostel room?,hostel_query
+Is wifi available in the hostel?,hostel_query
+What is the hostel curfew time?,hostel_query
+Are there separate hostels for boys and girls?,hostel_query
+How do I report a hostel maintenance issue?,hostel_query
+How do I get a hostel leave pass?,hostel_query
+What is the hostel room capacity?,hostel_query
+Is laundry service available in hostel?,hostel_query
+Can day scholars apply for hostel later?,hostel_query
+What is the mess menu for this week?,hostel_query
+Which companies visit for placements?,placement_query
+What is the average placement package?,placement_query
+How can I register for campus placements?,placement_query
+Is there placement training provided?,placement_query
+What is the highest package offered?,placement_query
+When do placements usually start?,placement_query
+Do you provide internship opportunities?,placement_query
+What is the placement percentage last year?,placement_query
+Is there a resume building workshop?,placement_query
+What facilities does the college have?,facilities_query
+Is there a gym on campus?,facilities_query
+Do you have a sports ground?,facilities_query
+Is there a canteen in college?,facilities_query
+Is wifi available on campus?,facilities_query
+Do you have a medical facility on campus?,facilities_query
+Is there a computer lab available?,facilities_query
+What extracurricular activities are offered?,facilities_query
+Is there a badminton court on campus?,facilities_query
+Does the college have an auditorium?,facilities_query
+Is there a cafeteria near the hostel?,facilities_query
+Are there charging points in classrooms?,facilities_query
+Does the campus have CCTV security?,facilities_query
+When does the semester start?,academic_calendar_query
+What is the academic calendar for this year?,academic_calendar_query
+When are the semester breaks?,academic_calendar_query
+When does college reopen after vacation?,academic_calendar_query
+What are the important academic dates?,academic_calendar_query
+When is the mid-semester break?,academic_calendar_query
+When do internal assessments usually happen?,academic_calendar_query
+What is the last working day of this semester?,academic_calendar_query
+When is the annual college fest?,academic_calendar_query
+What is the orientation day schedule for new students?,academic_calendar_query
+Who is the principal of the college?,general_faq
+What is the college address?,general_faq
+How can I contact student support?,general_faq
+Is there a student helpdesk?,general_faq
+What is the college website?,general_faq
+How can I meet my class advisor?,general_faq
+Where is the administration office located?,general_faq
+What is the emergency contact number?,general_faq
+How do I get a bonafide certificate?,general_faq
+How can I raise a complaint about a faculty member?,general_faq
+Where do I submit a leave application?,general_faq
+How can I get a transfer certificate?,general_faq
